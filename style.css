@@ -30,7 +30,7 @@ p{font-size:18px;font-weight:500}
 .nav{position:sticky;top:0;z-index:50;background:var(--ink);padding:14px 0}
 .nav__in{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:17px}
-.logo__dot{width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:800}
+.logo__dot{width: 50px; height: 40px; border-radius: 20px; background: var(--yellow); color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px; padding: 5px 20px; text-align: center; line-height: 14px;}
 .nav__links{display:flex;gap:28px}
 .nav__links a{color:#fff;text-decoration:none;font-weight:700;font-size:16px}
 .nav__links a:hover{color:var(--yellow)}
