@@ -39,7 +39,7 @@ overlay.addEventListener('click', e => { if (e.target === overlay) closeModal();
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !overlay.hidden) closeModal(); });
 
 // Фото: если файла нет, остаётся заглушка с подписью
-document.querySelectorAll('.photo img').forEach(img => {
+document.querySelectorAll('.photo img, .shot img').forEach(img => {
   img.addEventListener('error', () => img.remove());
 });
 

@@ -52,9 +52,12 @@ p{font-size:18px;font-weight:500}
 .eyebrow{font-size:16px;font-weight:700;color:var(--yellow);text-transform:uppercase;margin-bottom:16px}
 .eyebrow--blue{color:var(--blue)}
 .lead{font-size:20px;margin:20px 0 30px}
-.hero .photo{min-height:420px}
+.hero .photo{min-height:520px}
+.hero .photo img{object-position:center 35%}
 
 .stats{background:var(--soft)}
+.pre{font-size:15px;font-weight:700;color:var(--text);text-transform:uppercase}
+.num--sm{font-size:30px}
 .num{font-size:44px;font-weight:800;color:var(--blue);line-height:1.1}
 .stats h3{margin:8px 0;font-size:20px}
 .stats p{font-size:16px;color:var(--text)}
@@ -122,3 +125,29 @@ body.lock{overflow:hidden}
   .modal h2{font-size:25px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.modal{animation:none}.btn{transition:none}}
+
+/* Об авторе */
+.photo--portrait{min-height:0;aspect-ratio:4/5;max-height:620px}
+.photo--portrait img{object-position:center top}
+.about__lead{font-size:20px;font-weight:700;color:var(--text);margin-top:4px}
+.sub{margin:-18px 0 30px;font-weight:600}
+.reviews .sub{margin-top:-18px}
+
+/* Отзывы-скриншоты */
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.shot{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;background:repeating-linear-gradient(135deg,#E9EEFB 0 14px,#DCE4F8 14px 28px);color:var(--blue);font-weight:700;font-size:15px;padding:16px;text-decoration:none;box-shadow:0 4px 16px rgba(20,22,28,.12)}
+.shot::before{content:attr(data-label)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+
+/* Контакты */
+.contacts{background:var(--white)}
+.contact{display:flex;align-items:center;gap:20px;text-decoration:none;color:var(--ink);border:2px solid #DDE2EE;transition:border-color .15s,transform .15s}
+.contact:hover{border-color:var(--blue);transform:translateY(-2px)}
+.contact__ico{flex:none;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff}
+.contact__ico svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.contact__ico--tg{background:#229ED9}
+.contact__ico--ig{background:linear-gradient(135deg,#F58529,#DD2A7B 55%,#8134AF)}
+.contact__name{display:block;font-size:15px;font-weight:700;color:var(--text)}
+.contact__val{display:block;font-size:24px;font-weight:800;word-break:break-all}
+@media (max-width:900px){.shots{grid-template-columns:repeat(2,1fr);gap:14px}.photo--portrait{max-height:480px}.hero .photo{min-height:340px}.contact__val{font-size:20px}}
+.contacts h2{margin-bottom:30px}
